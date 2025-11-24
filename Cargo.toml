@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "services/chat",
+    "services/moderation",
+    "services/delivery",
+]
+resolver = "2"

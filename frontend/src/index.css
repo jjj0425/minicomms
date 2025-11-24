@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-color: #f8fafc;
+}
+
+.msg {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+.msg.ok {
+  background: #ecfdf5;          /* 綠系底色 */
+  border-color: #86efac;        /* 綠系邊框 */
+  color: #064e3b;               /* 深綠文字 */
+}
+.msg.blocked {
+  background: #fee2e2;          /* 紅系底色 */
+  border-color: #fca5a5;        /* 紅系邊框 */
+  color: #991b1b;               /* 深紅文字 */
+}
+.msg .reason {
+  font-size: 12px;
+  margin-top: 4px;
+  opacity: 0.9;
+}

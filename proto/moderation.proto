@@ -1,0 +1,10 @@
+syntax = "proto3";
+package moderation;
+
+service Moderation {
+  rpc Check (CheckRequest) returns (CheckResponse);
+}
+
+message CheckRequest { string text = 1; string ip = 2; }
+message Reason { string rule = 1; string detail = 2; }
+message CheckResponse { bool approved = 1; repeated Reason reasons = 2; }
